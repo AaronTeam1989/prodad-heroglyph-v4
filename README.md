@@ -75,3 +75,4 @@ Open the project history panel from the File menu and pick any stored autosave p
 Prodad and Heroglyph are trademarks of their respective owner. All other product names, including Adobe Premiere Pro and Vegas, are trademarks of their respective companies and are referenced here only to describe supported host applications.
 
 <!-- m:52cbfc55ae -->
+
